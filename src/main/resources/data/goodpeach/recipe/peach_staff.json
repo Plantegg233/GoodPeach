@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "P",
+    "S"
+  ],
+  "key": {
+    "P": {
+      "item": "goodpeach:wizard_peach"
+    },
+    "S": {
+      "tag": "c:rods"
+    }
+  },
+  "result": {
+    "id": "goodpeach:peach_staff",
+    "count": 1
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "goodpeach:pea_inted_hat",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.goodpeach.hat.title"
+    },
+    "description": {
+      "translate": "advancements.goodpeach.hat.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "code"
+    ]
+  ],
+  "parent": "goodpeach:peach/bewitchment"
+}

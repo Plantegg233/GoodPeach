@@ -1,0 +1,7 @@
+{
+  "type": "goodpeach:camp",
+  "biomes": "#goodpeach:has_structure/camp",
+  "step": "surface_structures",
+  "spawn_overrides": {},
+  "terrain_adaptation": "none"
+}

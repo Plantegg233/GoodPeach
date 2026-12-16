@@ -1,0 +1,9 @@
+{
+  "feature": "goodpeach:peach_colony_island",
+  "placement": [
+    {
+      "type": "minecraft:count",
+      "count": 1
+    }
+  ]
+}

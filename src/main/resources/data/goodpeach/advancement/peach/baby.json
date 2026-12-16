@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "minecraft:saddle",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.goodpeach.baby.title"
+    },
+    "description": {
+      "translate": "advancements.goodpeach.baby.description"
+    },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": true
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "code"
+    ]
+  ],
+  "parent": "goodpeach:peach/chill"
+}

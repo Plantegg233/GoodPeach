@@ -1,0 +1,28 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.goodpeach.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "MobTargetMixin",
+    "MultiNoiseBiomeSourceMixin",
+    "AbstractHorseMixin",
+    "PigMixin",
+    "StriderMixin",
+    "RunAroundLikeCrazyGoalMixin",
+    "AbstractHorseJumpMixin",
+    "CamelJumpMixin",
+    "AbstractHorseAccessor",
+    "LivingEntityHatMixin",
+    "MobHatMixin"
+  ],
+  "client": [
+    "KeyboardInputMixin",
+    "MouseHandlerMixin",
+    "LivingEntityRendererMixin",
+    "CustomHeadLayerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

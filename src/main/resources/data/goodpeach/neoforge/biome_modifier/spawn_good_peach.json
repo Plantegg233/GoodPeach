@@ -1,0 +1,13 @@
+{
+  "type": "goodpeach:peach_spawns",
+  "biomes": "minecraft:cherry_grove",
+  "scale": 7,
+  "spawners": [
+    {
+      "type": "goodpeach:wizard_peach",
+      "weight": 5,
+      "minCount": 1,
+      "maxCount": 2
+    }
+  ]
+}

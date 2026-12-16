@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "goodpeach:colony_icon",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.goodpeach.colony.title"
+    },
+    "description": {
+      "translate": "advancements.goodpeach.colony.description"
+    },
+    "frame": "challenge",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "code"
+    ]
+  ],
+  "parent": "goodpeach:peach/root"
+}

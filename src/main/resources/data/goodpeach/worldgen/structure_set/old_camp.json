@@ -1,0 +1,15 @@
+{
+  "placement": {
+    "type": "minecraft:random_spread",
+    "spacing": 7,
+    "separation": 3,
+    "salt": 7710329,
+    "spread_type": "linear"
+  },
+  "structures": [
+    {
+      "structure": "goodpeach:old_camp",
+      "weight": 1
+    }
+  ]
+}

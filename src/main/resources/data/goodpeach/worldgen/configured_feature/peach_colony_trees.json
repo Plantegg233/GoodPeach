@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:random_selector",
+  "config": {
+    "default": "goodpeach:peach_colony_oak",
+    "features": [
+      {
+        "chance": 0.1,
+        "feature": "goodpeach:peach_colony_fancy_oak"
+      },
+      {
+        "chance": 0.5,
+        "feature": "goodpeach:peach_colony_cherry"
+      }
+    ]
+  }
+}

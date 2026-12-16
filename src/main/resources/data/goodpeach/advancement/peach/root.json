@@ -1,0 +1,29 @@
+{
+  "display": {
+    "icon": {
+      "id": "goodpeach:wizard_peach",
+      "count": 1
+    },
+    "title": {
+      "translate": "advancements.goodpeach.root.title"
+    },
+    "description": {
+      "translate": "advancements.goodpeach.root.description"
+    },
+    "frame": "task",
+    "show_toast": false,
+    "announce_to_chat": false,
+    "hidden": false,
+    "background": "goodpeach:textures/gui/advancement_bg.png"
+  },
+  "criteria": {
+    "code": {
+      "trigger": "minecraft:impossible"
+    }
+  },
+  "requirements": [
+    [
+      "code"
+    ]
+  ]
+}

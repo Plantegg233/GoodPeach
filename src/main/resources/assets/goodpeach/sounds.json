@@ -1,0 +1,10 @@
+{
+  "music.overworld.peach_colony": {
+    "sounds": [
+      {
+        "name": "minecraft:music/overworld/meadow",
+        "stream": true
+      }
+    ]
+  }
+}
